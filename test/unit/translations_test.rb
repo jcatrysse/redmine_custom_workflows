@@ -28,6 +28,13 @@ class TranslationsTest < ActiveSupport::TestCase
     assert_equal({}, wrong.reject { |_, keys| keys.empty? })
   end
 
+  def test_the_spanish_notes_are_translated
+    assert_equal 'Para evitar que el objeto se destruya, utilice `return false`.',
+                 ::I18n.t(:text_custom_workflow_before_destroy_note, locale: :es)
+    assert_match(/\ALos scripts se ejecutan en el contexto del objeto Member/,
+                 ::I18n.t(:text_custom_workflow_member_code_note, locale: :es))
+  end
+
   private
 
   # Every text of this plugin in one language: { 'label_x' => 'X', 'label_y.one' => 'Y' }

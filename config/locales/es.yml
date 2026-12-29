@@ -78,8 +78,7 @@ es:
     por ejemplo, funciones y clases necesarias para otros flujos de trabajo
   text_custom_workflow_user_code_note: Los scripts se ejecutan en el contexto del objeto User cuando el usuario cambia
     (destruye). Utilice métodos y propiedades del usuario directamente (o a través de `self`)
-  text_custom_workflow_member_code_note: Scripts are executed in the context of Member object when member object changes
-    (destroys). Use methods and properties of the @member directly (or through `self`)
+  text_custom_workflow_member_code_note: Los scripts se ejecutan en el contexto del objeto Member cuando el miembro cambia (destruye). Utilice métodos y propiedades del miembro directamente (o a través de `self`)
   text_custom_workflow_group_code_note: Los scripts se ejecutan en el contexto del objeto Group cuando el grupo cambia
     (destruye). Utilice métodos y propiedades del grupo directamente (o a través de `self`)
   text_custom_workflow_group_users_code_note: Estos scripts se ejecutan cuando el usuario se añade al grupo/se elimina del
@@ -102,7 +101,7 @@ es:
     cambia (destruye). Utilice los métodos y propiedades de la entrada de tiempo directamente (o a través de `self`)
   text_custom_workflow_version_code_note: Los scripts se ejecutan en el contexto del objeto Version cuando la versión
     cambia (destruye). Utilizar métodos y propiedades de la versión directamente (o a través de `self`)
-  text_custom_workflow_before_destroy_note: To prevent destroying of the object use `return false`.
+  text_custom_workflow_before_destroy_note: Para evitar que el objeto se destruya, utilice `return false`.
 
   text_no_enabled_projects: Sin proyectos
   text_custom_workflow_author: Se incluirá en el XML exportado
