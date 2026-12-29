@@ -21,6 +21,8 @@ require File.expand_path('../test_helper', __dir__)
 
 # The texts of the languages that are kept complete
 class TranslationsTest < ActiveSupport::TestCase
+  # Words that are not the term of Redmine, or not the term the other texts use
+  OTHER_WORDS = { 'es' => /\btareas?\b/i }.freeze
   LANGUAGES = %w[nl es].freeze
 
   def test_the_languages_have_every_english_text_with_its_interpolations
@@ -33,6 +35,12 @@ class TranslationsTest < ActiveSupport::TestCase
                  ::I18n.t(:text_custom_workflow_before_destroy_note, locale: :es)
     assert_match(/\ALos scripts se ejecutan en el contexto del objeto Member/,
                  ::I18n.t(:text_custom_workflow_member_code_note, locale: :es))
+  end
+
+  OTHER_WORDS.each do |locale, words|
+    define_method("test_#{locale}_uses_one_word_for_every_term") do
+      assert_empty(texts(locale).select { |_, text| text.match?(words) })
+    end
   end
 
   private

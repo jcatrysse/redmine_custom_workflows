@@ -87,8 +87,7 @@ es:
     cambia (destruye). Utilice los métodos y propiedades del objeto fichero adjunto directamente (o a través de `self`). Tenga en cuenta que
     estos scripts afectarán a todos los tipos de adjuntos (petición, documento, páginas wiki, etc.), por lo que debe comprobar
     el campo 'container_type' adicionalmente en su script o seleccionar el objeto observable específico '... Adjuntos'.
-  text_custom_workflow_issue_attachments_code_note: Estos scripts se ejecutan cuando un fichero se añade o elimina
-    de la tarea. Use variables @issue and @attachment para acceder al objeto apropiado en sus scripts.
+  text_custom_workflow_issue_attachments_code_note: Estos scripts se ejecutan cuando un fichero se añade o elimina de la petición. Use variables @issue and @attachment para acceder al objeto apropiado en sus scripts.
   text_custom_workflow_project_code_note: Los scripts se ejecutan en el contexto del objeto Project cuando el Proyecto
     cambia (se destruye). Utilice métodos y propiedades del proyecto directamente (o a través de `self`)
   text_custom_workflow_project_attachments_code_note: Estos scripts se ejecutan cuando un fichero se añade o elimina
