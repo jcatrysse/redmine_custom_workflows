@@ -1,0 +1,78 @@
+# Dutch strings go here for Rails i18n
+nl:
+  project_module_custom_workflows_module: Aangepaste workflows
+  permission_manage_project_workflow: Aangepaste workflows van het project beheren
+  label_custom_workflow: Aangepaste workflow
+  label_custom_workflow_plural: Aangepaste workflows
+  label_custom_workflow_new: Nieuwe aangepaste workflow
+  label_workflow_scripts: Workflowscripts
+  label_custom_workflow_export: Exporteren
+  label_custom_workflow_import: Workflow importeren
+  label_save_workflows: Objecten opslaan
+  label_destroy_workflows: Objecten verwijderen
+  label_add_workflows: Objecten aan een verzameling toevoegen
+  label_remove_workflows: Objecten uit een verzameling verwijderen
+  button_custom_workflow_deactivate: Deactiveren
+  field_after_save: Workflowscript na het opslaan van het object
+  field_before_save: Workflowscript voor het opslaan van het object
+  field_after_destroy: Workflowscript na het verwijderen van het object
+  field_before_destroy: Workflowscript voor het verwijderen van het object
+  field_after_add: Workflowscript na het toevoegen van het object aan de verzameling
+  field_before_add: Workflowscript voor het toevoegen van het object aan de verzameling
+  field_after_remove: Workflowscript na het verwijderen van het object uit de verzameling
+  field_before_remove: Workflowscript voor het verwijderen van het object uit de verzameling
+  field_shared_code: Gedeelde code
+  field_observable: Object
+  field_enabled_for_all_projects: Ingeschakeld voor alle projecten
+  field_custom_workflow_author: E-mail van de auteur
+  field_custom_workflow_file: Selecteer het eerder geëxporteerde XML-bestand
+  field_custom_workflow:
+    script: Workflowscript
+  notice_successful_import: De aangepaste workflow is geïmporteerd
+  notice_successful_status_change: De status is gewijzigd
+  error_failed_import: Fout bij het importeren van de aangepaste workflow (onbekend formaat? zie het logbestand)
+  activerecord:
+    errors:
+      messages:
+        invalid_script: "bevat een fout: %{error}"
+        custom_workflow_error: Fout in een aangepaste workflow (neem contact op met een beheerder)
+        new_status_invalid: overgang van '%{old_status}' naar '%{new_status}' is niet toegestaan
+        scripts_absent: Er moet minstens één script ingevuld zijn
+  text_select_project_custom_workflows: Selecteer de aangepaste workflows van het project
+  text_custom_workflow_before_save_note: Hier kunt u eigenschappen van het issue wijzigen. Maak of wijzig in dit script geen gerelateerde issues. Gebruik `raise RedmineCustomWorkflows::Errors::WorkflowError, 'Message to user'` om met een fout te stoppen.
+  text_custom_workflow_after_save_note: Hier kunt u gerelateerde issues wijzigen of aanmaken. Dit script wordt ook voor de nieuw aangemaakte issues uitgevoerd. Voorzie dus controles om eindeloze herhaling te vermijden.
+  text_custom_workflow_issue_code_note: De scripts worden uitgevoerd in de context van het Issue-object, zoals gewone before_save- en after_save-callbacks. Gebruik de methodes en eigenschappen van het issue dus rechtstreeks (of via `self`). Instantievariabelen (@variable) zijn ook toegestaan.
+  text_custom_workflow_issue_relation_code_note: De scripts worden uitgevoerd in de context van het IssueRelation-object, zoals gewone before_save- en after_save-callbacks. Gebruik de methodes en eigenschappen van de issuerelatie dus rechtstreeks (of via `self`). Instantievariabelen (@variable) zijn ook toegestaan.
+  text_custom_workflow_shared_code_note: Deze code wordt voor elke andere workflow uitgevoerd en kan gedeelde code bevatten, bijvoorbeeld functies en klassen die andere workflows nodig hebben
+  text_custom_workflow_user_code_note: De scripts worden uitgevoerd in de context van het User-object wanneer de gebruiker gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van de gebruiker rechtstreeks (of via `self`)
+  text_custom_workflow_member_code_note: De scripts worden uitgevoerd in de context van het Member-object wanneer het lid gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van het lid rechtstreeks (of via `self`)
+  text_custom_workflow_group_code_note: De scripts worden uitgevoerd in de context van het Group-object wanneer de groep gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van de groep rechtstreeks (of via `self`)
+  text_custom_workflow_group_users_code_note: Deze scripts worden uitgevoerd wanneer een gebruiker aan een groep toegevoegd of uit een groep verwijderd wordt. Gebruik de variabelen @user en @group om in uw scripts bij de juiste objecten te komen.
+  text_custom_workflow_attachment_code_note: De scripts worden uitgevoerd in de context van het Attachment-object wanneer het bestand gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van het bestand rechtstreeks (of via `self`). Deze scripts gelden voor alle soorten bestanden (van issues, documenten, wikipagina's enz.). Controleer in uw script dus ook het veld 'container_type' of selecteer een specifiek object 'Bestanden van ...'.
+  text_custom_workflow_issue_attachments_code_note: Deze scripts worden uitgevoerd wanneer een bestand aan een issue toegevoegd of uit een issue verwijderd wordt. Gebruik de variabelen @issue en @attachment om in uw scripts bij de juiste objecten te komen.
+  text_custom_workflow_project_code_note: De scripts worden uitgevoerd in de context van het Project-object wanneer het project gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van het project rechtstreeks (of via `self`)
+  text_custom_workflow_project_attachments_code_note: Deze scripts worden uitgevoerd wanneer een bestand aan een project toegevoegd of uit een project verwijderd wordt. Gebruik de variabelen @project en @attachment om in uw scripts bij de juiste objecten te komen.
+  text_custom_workflow_wiki_content_code_note: De scripts worden uitgevoerd in de context van het WikiContent-object wanneer de wiki-inhoud gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van de wiki-inhoud rechtstreeks (of via `self`)
+  text_custom_workflow_wiki_page_attachments_code_note: Deze scripts worden uitgevoerd wanneer een bestand aan een wikipagina toegevoegd of uit een wikipagina verwijderd wordt. Gebruik de variabelen @page en @attachment om in uw scripts bij de juiste objecten te komen.
+  text_custom_workflow_time_entry_code_note: De scripts worden uitgevoerd in de context van het TimeEntry-object wanneer de tijdregistratie gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van de tijdregistratie rechtstreeks (of via `self`)
+  text_custom_workflow_version_code_note: De scripts worden uitgevoerd in de context van het Version-object wanneer de versie gewijzigd of verwijderd wordt. Gebruik de methodes en eigenschappen van de versie rechtstreeks (of via `self`)
+  text_custom_workflow_before_destroy_note: Gebruik `return false` om te vermijden dat het object verwijderd wordt.
+  text_no_enabled_projects: Geen projecten
+  text_custom_workflow_author: Wordt opgenomen in de geëxporteerde XML
+  text_custom_workflow_disabled: uitgeschakeld door de beheerder
+  text_custom_workflow_is_for_all: ingeschakeld voor alle projecten
+  custom_workflow_observable_shared: <gedeelde code>
+  custom_workflow_observable_issue: Issue
+  custom_workflow_observable_issue_relation: Issuerelatie
+  custom_workflow_observable_issue_attachments: Bestanden van issues
+  custom_workflow_observable_group: Groep
+  custom_workflow_observable_user: Gebruiker
+  custom_workflow_observable_member: Lid
+  custom_workflow_observable_attachment: Bestand
+  custom_workflow_observable_project: Project
+  custom_workflow_observable_project_attachments: Bestanden van projecten
+  custom_workflow_observable_wiki_content: Wiki-inhoud
+  custom_workflow_observable_wiki_page_attachments: Bestanden van wikipagina's
+  custom_workflow_observable_group_users: Gebruikers van een groep
+  custom_workflow_observable_time_entry: Tijdregistratie
+  custom_workflow_observable_version: Versie
