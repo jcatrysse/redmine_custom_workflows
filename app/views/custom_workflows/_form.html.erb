@@ -28,7 +28,6 @@
                       CustomWorkflow::OBSERVABLES.collect { |o| [l("custom_workflow_observable_#{o}"), o] }, {},
                       onchange: 'this.form.submit()',
                       disabled: !@workflow.new_record? %></p>
-      <p><%= f.text_area :description, class: 'wiki-edit' %></p>
       <% if @workflow.projects_association? %>
         <p>
           <%= f.check_box :is_for_all, onclick: "checkAndDisable('custom_workflow_enabled_projects', this.checked);",
@@ -57,6 +56,10 @@
       </div>
     </div>
   <% end %>
+</div>
+
+<div class="box tabular">
+  <p><%= f.text_area :description, class: 'wiki-edit' %></p>
 </div>
 
 <div id="custom_workflow_scripts" class="box tabular">

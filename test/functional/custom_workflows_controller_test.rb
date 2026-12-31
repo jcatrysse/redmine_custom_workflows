@@ -54,6 +54,15 @@ class CustomWorkflowsControllerTest < RedmineCustomWorkflows::Test::TestCase
                   1
   end
 
+  # The toolbar of the editor needs the width of the page, not that of a column
+  def test_edit_has_the_description_across_the_page
+    post '/login', params: { username: 'admin', password: 'admin' }
+    get "/custom_workflows/#{@cw1.id}/edit"
+    assert_response :success
+    assert_select 'form div.box.tabular textarea.wiki-edit[name=?]', 'custom_workflow[description]', 1
+    assert_select '.splitcontent textarea.wiki-edit', 0
+  end
+
   def test_import_of_an_export_made_by_two_one_three
     post '/login', params: { username: 'admin', password: 'admin' }
     file = Rack::Test::UploadedFile.new(File.expand_path('../fixtures/files/custom_workflow_2.1.3.xml', __dir__),
